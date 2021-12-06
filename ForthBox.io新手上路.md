@@ -25,6 +25,7 @@ https://forthbox.io/#/minting
 切記，每十二小時只能餵養一次
 
 ![圖六: 間隔12小時餵養原則](https://user-images.githubusercontent.com/22489112/144809550-c655a64f-66c7-4085-bd4d-23cfd102411b.PNG)
+
 從我昨天下午開始玩記錄到半夜十二點，每分鐘自動生成FBX以及換算美元的走勢圖如下
 
 ![圖七: 第一天FBX與美元每分鐘的生成走勢圖](https://user-images.githubusercontent.com/22489112/144809551-2a4fd912-0919-45e5-b8da-6626e0f5b959.PNG)
