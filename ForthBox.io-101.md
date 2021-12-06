@@ -29,11 +29,13 @@ You can only feed each ApeGod every 12 hours:
 **Pic 6: 12 hours rule**
 
 ![Pic 6: 12 hours rule](https://user-images.githubusercontent.com/22489112/144809548-196a827a-2c81-4247-a083-f6ef20acd53d.PNG)
+
 Based on my calculation from the beginning of Day1 (I spent about an hour or so to figure out how to feed lol)
 
 **Pic 7: Day 1 per minutes return**
 
 ![Pic 7: Day 1 per minutes return](https://user-images.githubusercontent.com/22489112/144809551-2a4fd912-0919-45e5-b8da-6626e0f5b959.PNG)
+
 And my combination as follows:
 1. ApeGod#99 HashRate 200
 2. ApeGod#518 HashRate 200
