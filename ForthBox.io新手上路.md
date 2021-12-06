@@ -2,7 +2,7 @@
 
 https://forthbox.io/#/share?inviter=0xD15ef1f3b3ee6bA156fF04f81F8366F6318B5884
 
-![圖一: 從介紹頁面連結狐狸錢包](https://user-images.githubusercontent.com/22489112/144809532-32ef3b64-6637-4bec-a10f-f39f54aed59a.PNG)
+![圖一: 從介紹頁面連結狐狸錢包](https://user-images.githubusercontent.com/22489112/144809537-3d06dbf5-f89f-45f8-8aef-a9a9afcc82a6.PNG)
 
 連結好錢包之後，可以到這個網址去鑄造火腿猴兒
 https://forthbox.io/#/minting
