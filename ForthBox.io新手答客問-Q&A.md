@@ -7,17 +7,17 @@
 
 * 問: FORTH屬於ETH公鏈，為何在BSC可以買到?
   答: 有做合約跨鏈
-![圖一: FORTH合約](<blockquote class="imgur-embed-pub" lang="en" data-id="f7f06w7"><a href="https://imgur.com/f7f06w7">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![圖一: FORTH合約](https://user-images.githubusercontent.com/22489112/144809561-cc4d27fe-483e-4583-98b2-7455131abead.PNG)
 
 * 問: 要怎麼在薄餅買FBX?
   直接到 https://pancakeswap.finance/swap
   或者從薄餅首頁照下圖點擊
-![圖二: 薄餅交換](https://imgur.com/yDHjHP7)
+![圖二: 薄餅交換](https://user-images.githubusercontent.com/22489112/144809563-23f80483-88eb-466a-8a78-ac532ced0c9d.PNG)
 
   從下圖的紫色輸入框貼上FBX的BSC合約地址:
   0xfd57ac98aa8e445c99bc2c41b23997573fadf795
 
-![圖三: 輸入錢包位址](https://imgur.com/K9j4zms)
+![圖三: 輸入錢包位址](https://user-images.githubusercontent.com/22489112/144809564-f745eba9-1a56-47be-8787-58e7b917b1c4.PNG)
 
 然後就可以兌換了
 
