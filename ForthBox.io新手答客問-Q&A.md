@@ -24,3 +24,7 @@
 * 問: 要怎麼在薄餅買FORTH?
   答: 如FBX，只是最後換成FORTH合約地址:
       0xc979c4b8193c22ea0fd685395e504f407d3ab887
+
+* 問: 多少天能升级到13级？
+  答: 105 * 12 / 24 = 52天半
+![圖五: 算力與等級](https://user-images.githubusercontent.com/22489112/144809547-b716d086-f45b-4106-8a1e-813e8f24e3c6.PNG)
