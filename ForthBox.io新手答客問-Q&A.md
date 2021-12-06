@@ -7,7 +7,7 @@
 
 * 問: FORTH屬於ETH公鏈，為何在BSC可以買到?
   答: 有做合約跨鏈
-![圖一: FORTH合約](https://imgur.com/f7f06w7)
+![圖一: FORTH合約](<blockquote class="imgur-embed-pub" lang="en" data-id="f7f06w7"><a href="https://imgur.com/f7f06w7">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
 * 問: 要怎麼在薄餅買FBX?
   直接到 https://pancakeswap.finance/swap
