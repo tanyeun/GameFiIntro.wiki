@@ -69,3 +69,4 @@
 
 升級最直接的影響是算力的增加，除此之外，有空投獎勵
 ![圖](https://user-images.githubusercontent.com/22489112/144964800-9526b285-d7d2-4e1a-89bd-6ed465521420.PNG)
+總共9843個傳奇NFT
