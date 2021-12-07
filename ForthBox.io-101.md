@@ -1,3 +1,5 @@
+## Before you start, please keep in mind that this project has nothing to do with AMPL/FORTH foundation. Just similar name.
+
 [Official Feeding Guide](https://medium.com/@forthboxofficial/feeding-instructions-f7b373421e16)
 
 If you like the post and would like to give it a try.
