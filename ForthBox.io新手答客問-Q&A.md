@@ -16,13 +16,8 @@
 
 Alternatively, for H1 and H2, an underline-ish style:
 
-Alt-H1
-======
-
-Alt-H2
-------
-
 <a name="q1"/>
+
 ##  問: 打造基本款猴兒划算還是餵養划算?
 
 
