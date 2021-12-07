@@ -5,7 +5,8 @@ After some research and the help by others, here's what I found:
 
 Here are some evidence:
 
-`[FORTH Token on CoinGecko](https://www.coingecko.com/en/coins/ampleforth-governance-token)`can link to the official Telegram group:
+`[[FORTH Token on CoinGecko](https://www.coingecko.com/en/coins/ampleforth-governance-token)](https://www.coingecko.com/en/coins/ampleforth-governance-token)`
+can link to the official Telegram group:
 ![FORTH](https://user-images.githubusercontent.com/22489112/145047546-3f275c5e-99b3-4733-baa4-f6b394aae3d5.PNG)
 
 It is confirmed by both the group admin and owner that:
