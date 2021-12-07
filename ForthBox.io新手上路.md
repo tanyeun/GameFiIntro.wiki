@@ -1,3 +1,5 @@
+## 決定要玩之前，先注意這個項目跟AMPL/FORTH基金會沒有任何關係，只是名字很類似而已
+
 如果各位小夥伴喜歡我的介紹，歡迎使用以下連結註冊支持我喔:
 
 https://forthbox.io/#/share?inviter=0xD15ef1f3b3ee6bA156fF04f81F8366F6318B5884
