@@ -16,3 +16,6 @@ It is confirmed by both the group admin and owner that:
 2. Forth Foundation on Twitter also has nothing to do with them
 ![STAR_FORTH_Ftwitter](https://user-images.githubusercontent.com/22489112/145048290-102c46d5-502c-4757-a128-6863aa0f8b8e.PNG)
 ![STAR_FORTH_F](https://user-images.githubusercontent.com/22489112/145048365-947d5f48-d15e-4af7-a84b-278a3d0729d2.PNG)
+
+Here's the link to the official Ampl on twitter. [AMPL Twitter](https://twitter.com/AmpleforthOrg)
+Here's the link to the Forth Foundation. [Forth Foundation](https://twitter.com/FoundationForth)
