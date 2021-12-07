@@ -1,20 +1,13 @@
 #####  目錄
+
+
 [問: 打造基本款猴兒划算還是餵養划算?](#q1)
-
 [問: FORTH屬於ETH公鏈，為何在BSC可以買到?](#q2)
-
 [問: 要怎麼在薄餅買FBX?](#q3)
-
 [問: 要怎麼在薄餅買FORTH?](#q4)
-
 [問: 多少天能升级到13级?](#q5)
-
 [問: 一天能领几只猴子?](#q5)
 
-## H2
-
-
-Alternatively, for H1 and H2, an underline-ish style:
 
 <a name="q1"/>
 
@@ -27,6 +20,7 @@ Alternatively, for H1 and H2, an underline-ish style:
      詳細等級對應算力的表格，可以見這篇文章的圖五
       
 <a name="q2"/>
+
 ## 問: FORTH屬於ETH公鏈，為何在BSC可以買到?
 
 
@@ -34,6 +28,7 @@ Alternatively, for H1 and H2, an underline-ish style:
 ![圖一: FORTH合約](https://user-images.githubusercontent.com/22489112/144809561-cc4d27fe-483e-4583-98b2-7455131abead.PNG)
 
 <a name="q3"/>
+
 ## 問: 要怎麼在薄餅買FBX?
 
   直接到 https://pancakeswap.finance/swap
@@ -48,6 +43,7 @@ Alternatively, for H1 and H2, an underline-ish style:
 然後就可以兌換了
 
 <a name="q4"/>
+
 ## 問: 要怎麼在薄餅買FORTH?
 
   答: 如FBX，只是最後換成FORTH合約地址:
