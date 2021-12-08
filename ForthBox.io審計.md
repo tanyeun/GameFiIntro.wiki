@@ -1,25 +1,25 @@
-目前沒有出來
-社群裡官方答復是有新加坡的團隊再做
-也有網友說gitbook有出來
-但我還沒有看到任何報告或數據
+  目前沒有出來
+  社群裡官方答復是有新加坡的團隊再做
+  也有網友說gitbook有出來
+  但我還沒有看到任何報告或數據
 
-有一個電報群叫做[牛仔資本](https://t.me/CowboyCapital)
-![牛仔資本](https://user-images.githubusercontent.com/22489112/145173357-6351cf4e-8384-4518-a2d6-b534cac895d2.PNG)
-如果輸入ForthBox Coin: 0xFD57aC98aA8E445C99bc2C41B23997573fAdf795，會得到以下結果:
-`
-🤠 牛仔社区出品 @COWBOYCAPITAL
-代币: FBX(ForthBox Coin)
-合约: f795        貔貅⚠️ (网络参考)
-买入: 未知        卖出: 未知
-权限: 未知         LP(BNB): 未知
-🧑‍💻代码检测
-交易开关: 无      手续费: 无
-增发开关: 无      黑名单: 无
-🐥持仓情况
-前五占比: 97%
-e4c9:58.0%        4556: 21.00%
-8b0b:10.0%        0ff9: 5.00%
-b61f:3.0%`
+  有一個電報群叫做[牛仔資本](https://t.me/CowboyCapital)
+  ![牛仔資本](https://user-images.githubusercontent.com/22489112/145173357-6351cf4e-8384-4518-a2d6-b534cac895d2.PNG)
+  如果輸入ForthBox Coin: 0xFD57aC98aA8E445C99bc2C41B23997573fAdf795，會得到以下結果:
+
+  🤠 牛仔社区出品 @COWBOYCAPITAL
+  代币: FBX(ForthBox Coin)
+  合约: f795        貔貅⚠️ (网络参考)
+  买入: 未知        卖出: 未知
+  权限: 未知         LP(BNB): 未知
+  🧑‍💻代码检测
+  交易开关: 无      手续费: 无
+  增发开关: 无      黑名单: 无
+  🐥持仓情况
+  前五占比: 97%
+  e4c9:58.0%        4556: 21.00%
+  8b0b:10.0%        0ff9: 5.00%
+  b61f:3.0%`
 
 另外，我也把目前知道一些比較有用的合約或者代幣等地位址，紀錄如下:
 [ForthBox Ham NFT](https://bscscan.com/token/0x1f599a0281d024bfef7e198bdae78b49a6e87049) 0x1f599a0281d024bfef7e198bdae78b49a6e87049
