@@ -31,7 +31,9 @@
 其中在ForthBox Ham NFT你可以看到有一個位址[0x55f2856706872f69e8cfc00c2abdf2d4adf6ae50](https://bscscan.com/token/0x1f599a0281d024bfef7e198bdae78b49a6e87049?a=0x55f2856706872f69e8cfc00c2abdf2d4adf6ae50)<br/>
 擁有75%個NFT, 22,031隻<br/>
 ![75%NFT](https://user-images.githubusercontent.com/22489112/145174461-8f111e23-42f0-4e7e-955d-aa7abab9d930.PNG)<br/>
-以我目前的理解，還無法解釋怎麼回事<br/>
+有網友指出0x55f2856706872f69e8cfc00c2abdf2d4adf6ae50是質押合約的位置
+也就是說目前這個遊戲，有75%的NFT正在挖礦
+有25%可能閒置，或者在拍賣之類的
 
 另外，也有一個網友注意到這個位址[0xfa332f295b18acf50b9a5d9f71c8a361fa48c13f](https://bscscan.com/token/0xFD57aC98aA8E445C99bc2C41B23997573fAdf795?a=0xfa332f295b18acf50b9a5d9f71c8a361fa48c13f)<br/>
 ![Whale](https://user-images.githubusercontent.com/22489112/145175598-1019575c-2371-409a-a0c9-def5c194f449.png)<br/>
