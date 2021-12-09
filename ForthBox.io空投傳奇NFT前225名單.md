@@ -6,7 +6,7 @@
 
 從BSC Scan去反查，可以各錢包的完整交易過程 (前十)
 | 錢包位指        | 獲得空投數         | 動態  | 投入資金(BNB) |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| -----:|-----:|
 | [0xa4afd7234623bcaebb3d1b1745d6f9eb5cb7a0f6](https://bscscan.com/address/0xa4afd7234623bcaebb3d1b1745d6f9eb5cb7a0f6) | 20 | Mint NFT34次 | |
 | [0x8be07de9078ddf00a0416f2634f8b06c601220e8](https://bscscan.com/address/0x8be07de9078ddf00a0416f2634f8b06c601220e8) | 15 | Mint NFT14次1邀請 | |
 | [0x572c0c5dfb72ae7830b62da433b0afdbed44a7c3](https://bscscan.com/address/0x572c0c5dfb72ae7830b62da433b0afdbed44a7c3) | 10 | Mint NFT10次 | 607.83 |
