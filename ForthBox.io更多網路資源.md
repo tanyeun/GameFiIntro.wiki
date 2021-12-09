@@ -11,3 +11,7 @@
 
 [早期项目吞金兽模式经济模型ForthBox游戏聚合器能否成为百倍火箭猿](https://bihu.com/article/1872611828)
 
+## 其他
+
+[dapp遊戲排名](https://dappradar.com/rankings/protocol/binance-smart-chain/category/games) 新榜排名第一 (12/9/2021)
+![x](https://user-images.githubusercontent.com/22489112/145389199-cabb8b5a-f0bd-4f27-ba6c-58a1209e84c9.PNG)
