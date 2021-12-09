@@ -4,7 +4,7 @@
 
 
 
-從BSC Scan去反查，可以各錢包的完整交易過程 (前五)
+從BSC Scan去反查，可以各錢包的完整交易過程 (前十)
 | 錢包位指        | 獲得空投數         | 觀察  |
 | ------------- |:-------------:| -----:|
 | [0xa4afd7234623bcaebb3d1b1745d6f9eb5cb7a0f6](https://bscscan.com/address/0xa4afd7234623bcaebb3d1b1745d6f9eb5cb7a0f6) | 20 | Mint NFT34次 |
