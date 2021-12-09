@@ -12,8 +12,9 @@
 [早期项目吞金兽模式经济模型ForthBox游戏聚合器能否成为百倍火箭猿](https://bihu.com/article/1872611828)
 
 ## 社群
-[官方中文電報群](https://t.me/ForthBox_Chinese)
-[官方英文電報群](https://t.me/ForthBox_Official)
+[官方中文電報群](https://t.me/ForthBox_Chinese)  <br/>
+[官方英文電報群](https://t.me/ForthBox_Official)  <br/>
+[官方推特](https://twitter.com/forthbox) <br/>
 
 ## 其他
 
