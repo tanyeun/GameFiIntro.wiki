@@ -21,8 +21,9 @@ After ApeGod mint, you need to stake it. Otherwise it's not going to create FBX 
 
 **Pic 4: Stake ApeGod**
 ![Pic 4: Stake ApeGod](https://user-images.githubusercontent.com/22489112/144809546-1e31957c-c6f8-4c69-bac9-2bfefd4c6518.PNG)
-Be aware that the basic ApeGod only has 1 Hashrate. If you want to add value to your NFT in the future, you need to level it up. Each level up is <br/>approximately 20U. Based on below table you can check the computation power
-<br/>
+Be aware that the basic ApeGod only has 1 Hashrate. If you want to add value to your NFT in the future<br/>
+you need to level it up. Each level up is approximately 20U. Based on below table you can check the computation power<br/>
+
 **Pic 5: Computation Power and Level Table**
 
 ![Pic 5: Computation Power and Level Table](https://user-images.githubusercontent.com/22489112/144809547-b716d086-f45b-4106-8a1e-813e8f24e3c6.PNG)
