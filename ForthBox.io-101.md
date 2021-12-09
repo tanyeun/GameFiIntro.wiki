@@ -2,18 +2,18 @@
 
 [Official Feeding Guide](https://medium.com/@forthboxofficial/feeding-instructions-f7b373421e16)
 
-If you like the post and would like to give it a try.
-Please use the below link to support me:
+If you like the post and would like to give it a try. <br/>
+Please use the below link to support me:<br/>
 https://forthbox.io/#/share?inviter=0xD15ef1f3b3ee6bA156fF04f81F8366F6318B5884
 
 **Pic 1: Connect Wallet**
 ![Pic 1: Connect Wallet](https://user-images.githubusercontent.com/22489112/144809532-32ef3b64-6637-4bec-a10f-f39f54aed59a.PNG)
-Go to https://forthbox.io/#/minting
-Or click on Games->Mint Ham
+Go to https://forthbox.io/#/minting<br/>
+Or click on Games->Mint Ham<br/>
 
 **Pic 2: Mint Ham Preparation**
 ![Pic 2: Mint Ham Preparation](https://user-images.githubusercontent.com/22489112/144809540-3842195d-6663-4424-82bd-20a3ce113f0a.PNG)
-Start minting your first ApeGod, only need to pay gas fee
+Start minting your first ApeGod, only need to pay gas fee<br/>
 
 **Pic 3: Mint ApeGod**
 ![Pic 3: Mint ApeGod](https://user-images.githubusercontent.com/22489112/144809542-67dfb772-c237-49db-86d3-9fcf36aa0cf4.PNG)
@@ -21,8 +21,8 @@ After ApeGod mint, you need to stake it. Otherwise it's not going to create FBX 
 
 **Pic 4: Stake ApeGod**
 ![Pic 4: Stake ApeGod](https://user-images.githubusercontent.com/22489112/144809546-1e31957c-c6f8-4c69-bac9-2bfefd4c6518.PNG)
-Be aware that the basic ApeGod only has 1 Hashrate. If you want to add value to your NFT in the future, you need to level it up. Each level up is approximately 20U. Based on below table you can check the computation power
-
+Be aware that the basic ApeGod only has 1 Hashrate. If you want to add value to your NFT in the future, you need to level it up. Each level up is <br/>approximately 20U. Based on below table you can check the computation power
+<br/>
 **Pic 5: Computation Power and Level Table**
 
 ![Pic 5: Computation Power and Level Table](https://user-images.githubusercontent.com/22489112/144809547-b716d086-f45b-4106-8a1e-813e8f24e3c6.PNG)
