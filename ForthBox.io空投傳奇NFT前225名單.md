@@ -16,4 +16,4 @@
 | [0xb5eabdd6d08121c1b685c913508318e4aa4dfb62](https://bscscan.com/address/0xb5eabdd6d08121c1b685c913508318e4aa4dfb62) | 10 | Mint NFT10次 |
 | [0xc5afe56fe7f6b8cee3bed94fa75d257e29f44fcf](https://bscscan.com/address/0xc5afe56fe7f6b8cee3bed94fa75d257e29f44fcf) | 10 | Mint NFT10次3提款 |
 | [0xd10e4f7dd8d0f54454b34f510ad6fe8e2578f86a](https://bscscan.com/address/0xd10e4f7dd8d0f54454b34f510ad6fe8e2578f86a) | 10 | Mint NFT11次 |
-| [0xdf0d9efb845a03e7b59971b1943b739e91ecfd73](https://bscscan.com/address/0xdf0d9efb845a03e7b59971b1943b739e91ecfd73) | 10 | Mint NFT1次1邀請 |
+| [0xdf0d9efb845a03e7b59971b1943b739e91ecfd73](https://bscscan.com/address/0xdf0d9efb845a03e7b59971b1943b739e91ecfd73) | 10 | Mint NFT10次1邀請 |
