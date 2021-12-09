@@ -1,3 +1,6 @@
+
+## 前三天回本速度比較
+
 ![p](https://user-images.githubusercontent.com/22489112/145001877-1743d2a5-0281-473a-9b85-e6259259977a.png)
 
 上面的圖是產出FBX的速率已分鐘為單位
