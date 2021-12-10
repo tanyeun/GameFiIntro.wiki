@@ -14,7 +14,7 @@ Head of development of multiple exchanges<br/>
 Blockchain serial entrepreneur<br/>
 Java full stack engineer<br/>
 <br/>
-**Elena CMO**<br/>
+**Elena Sushkova CMO**<br/>
 Master of Moscow State University<br/>
 ZB GROUP CIS Regional Project Leader<br/>
 Rich experience in the Internet and investment field<br/>
