@@ -2,7 +2,7 @@
 
 有網友找到這則[募資項目在hackerlink](https://hackerlink.io/zh/buidl/1646)<br/>
 <br/>
-**Jacky  CEO**  <br/>
+**Jacky Ong CEO**  <br/>
 Compuer Science Ms Degree of Stanford University<br/>
 Leader of Multinational Industry 4.0 Project<br/>
 Serial entrepreneur in traditional industries<br/>
