@@ -1,43 +1,42 @@
-目前還是個謎
+目前還是個謎<br/>
 
-有網友找到這則[募資項目在hackerlink](https://hackerlink.io/zh/buidl/1646)
-<p>
-**Jacky  CEO**  
-Compuer Science Ms Degree of Stanford University
-Leader of Multinational Industry 4.0 Project
-Serial entrepreneur in traditional industries
-Early Bitcoin supporter for over 13 years
-
-**Shawn CTO**
-Master of Melbourne University
-Head of development of multiple exchanges
-Blockchain serial entrepreneur
-Java full stack engineer
-
-**Elena CMO**
-Master of Moscow State University
-ZB GROUP CIS Regional Project Leader
-Rich experience in the Internet and investment field
-Service experience of multiple multinational blockchain companies
-
-**Lee**
-Chief Contract Engineer
-PhD in Physics
-Head of Software Outsourcing Company
-Years of experience in smart contract development
-C++ full stack engineer
-
-**Tony**
-Head of back-end development of Google
-Bachelor of Software Engineering
-
-**Vince**
-Head of Front-end Development of Tencent
-Bachelor of Software Engineering
-
-**Nikolay Shkilev, PhD**
-ADVISOR
-Founder of "Private Business Club"
-CEO of Zelwin.com - Marketplace of Goods
-Entrepreneur. Mentor. Speaker. Advisor.
-</p>
+有網友找到這則[募資項目在hackerlink](https://hackerlink.io/zh/buidl/1646)<br/>
+<br/>
+**Jacky  CEO**  <br/>
+Compuer Science Ms Degree of Stanford University<br/>
+Leader of Multinational Industry 4.0 Project<br/>
+Serial entrepreneur in traditional industries<br/>
+Early Bitcoin supporter for over 13 years<br/>
+<br/>
+**Shawn CTO**<br/>
+Master of Melbourne University<br/>
+Head of development of multiple exchanges<br/>
+Blockchain serial entrepreneur<br/>
+Java full stack engineer<br/>
+<br/>
+**Elena CMO**<br/>
+Master of Moscow State University<br/>
+ZB GROUP CIS Regional Project Leader<br/>
+Rich experience in the Internet and investment field<br/>
+Service experience of multiple multinational blockchain companies<br/>
+<br/>
+**Lee**<br/>
+Chief Contract Engineer<br/>
+PhD in Physics<br/>
+Head of Software Outsourcing Company<br/>
+Years of experience in smart contract development<br/>
+C++ full stack engineer<br/>
+<br/>
+**Tony**<br/>
+Head of back-end development of Google<br/>
+Bachelor of Software Engineering<br/>
+<br/>
+**Vince**<br/>
+Head of Front-end Development of Tencent<br/>
+Bachelor of Software Engineering<br/>
+<br/>
+**Nikolay Shkilev, PhD**<br/>
+ADVISOR<br/>
+Founder of "Private Business Club"<br/>
+CEO of Zelwin.com - Marketplace of Goods<br/>
+Entrepreneur. Mentor. Speaker. Advisor.     <br/>
