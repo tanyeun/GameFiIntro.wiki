@@ -32,7 +32,7 @@
 
 另外，我也把目前知道一些比較有用的合約或者代幣等地位址，紀錄如下:<br/>
 | 名稱| 位置          | 
-| ------------- |:-------------:| 
+| ------------- |:-------------| 
 |[ForthBox Ham NFT](https://bscscan.com/token/0x1f599a0281d024bfef7e198bdae78b49a6e87049)| 0x1f599a0281d024bfef7e198bdae78b49a6e87049|
 |[ForthBox Coin(FBX)](https://bscscan.com/token/0xFD57aC98aA8E445C99bc2C41B23997573fAdf795)| 0xFD57aC98aA8E445C99bc2C41B23997573fAdf795|
 |[ForthBox Ham DeFi Contract](https://bscscan.com/address/0x55f2856706872f69e8cfc00c2abdf2d4adf6ae50)|0x55f2856706872f69e8cfc00c2abdf2d4adf6ae50|
