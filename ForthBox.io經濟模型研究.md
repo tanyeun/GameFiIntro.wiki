@@ -72,3 +72,14 @@
 這就是他跟我的距離阿<br/>
 
 
+## 沒看懂的部分
+![ab](https://user-images.githubusercontent.com/22489112/147380289-9016d3cf-baf3-4cf3-9eb9-4a15bd7f72ed.PNG)
+寫給投資人看的??
+
+
+## 回購機制
+![ac](https://user-images.githubusercontent.com/22489112/147380290-40380abb-62b1-465a-a654-8133686704ee.PNG)
+
+12/25的走勢來看
+並沒有發生回購
+![ad](https://user-images.githubusercontent.com/22489112/147380351-b510a1f7-fd8d-4d3c-84cd-5ff371908726.PNG)
