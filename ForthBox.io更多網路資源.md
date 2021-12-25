@@ -1,6 +1,7 @@
 ## 影片
 
-[上新FORTHBOX 游戏聚合孵化器 领取猿神 NFT 链接 攻略](https://www.youtube.com/watch?v=vRpWysmQ-fM)
+[上新FORTHBOX 游戏聚合孵化器 领取猿神 NFT by xtt](https://www.youtube.com/watch?v=vRpWysmQ-fM)
+[元宇宙猿神教學 by Roy](https://www.youtube.com/watch?v=du59UNAQGl8)
 
 
 ## 文章
