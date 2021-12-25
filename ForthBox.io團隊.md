@@ -40,3 +40,6 @@ ADVISOR<br/>
 Founder of "Private Business Club"<br/>
 CEO of Zelwin.com - Marketplace of Goods<br/>
 Entrepreneur. Mentor. Speaker. Advisor.     <br/>
+
+## 合作夥伴
+![aa](https://user-images.githubusercontent.com/22489112/147375294-ab4d1a4d-63a7-43b7-a82c-100de2d95ae5.PNG)
