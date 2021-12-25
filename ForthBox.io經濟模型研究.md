@@ -113,3 +113,9 @@ Maturity - 14% / Community - 83% / Contract - 98%
 |[0xfd57ac98aa8e445c99bc2c41b23997573fadf795](https://bscscan.com/address/0xfd57ac98aa8e445c99bc2c41b23997573fadf795)|ForthBox Coin (FBX)|2204|
 |[0x9f07679ea7011da476ed03968558742e518bca38](https://bscscan.com/address/0x9f07679ea7011da476ed03968558742e518bca38)|Pancake LPs (Cake-LP)|10|
 |[0x55d398326f99059ff775485246999027b3197955](https://bscscan.com/address/0x55d398326f99059ff775485246999027b3197955)|Binance-Peg BSC-USD (BSC-USD)|2204|
+
+這段是另一位網友針對這個記錄的解釋:
+```javascript
+因为有的人是在卖得时候交易对是FBX换BNB的，那我们FBX池子是FBX-USDT
+那样薄饼的这个池子地址就必须自动的去兑换成BNB给用户了。
+```
