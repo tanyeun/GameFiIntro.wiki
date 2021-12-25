@@ -28,6 +28,20 @@
   b61f:3.0%
 ```
 
+有另一個電報群，叫做[LSR Finance](https://t.me/lasereyestoken)<br/>
+如果輸入ForthBox Coin: 0xFD57aC98aA8E445C99bc2C41B23997573fAdf795，會得到以下結果:<br/>
+```javascript
+ForthBox Coin $FBX
+——————————————
+Assessment: Moderate risk
+Score: 67%
+——————————————
+Audit Details (https://desk.lsr.finance/asset/fbx-forthbox-coin)
+Maturity - 14% / Community - 83% / Contract - 98%
+——————————————
+❗️0% = Dangerous risk, 100% = Low risk
+❗️Not a financial advice! DYOR!
+```
 ## 鍊上數據
 
 另外，我也把目前知道一些比較有用的合約或者代幣等地位址，紀錄如下:<br/>
