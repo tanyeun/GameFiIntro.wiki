@@ -100,14 +100,14 @@ Maturity - 14% / Community - 83% / Contract - 98%
 
 ## 持續拋賣
 ![ae](https://user-images.githubusercontent.com/22489112/147380712-11d5606b-e3de-4ad5-814d-47ea979bf9b6.PNG)
-有網友指出
-他發現有一帳號一直在拋售
-每天十萬FBX
-截圖顯示的帳號的BSC SCAN在此 [0x9f07679ea7011da476ed03968558742e518bca38](https://bscscan.com/address/0x9f07679ea7011da476ed03968558742e518bca38)
-不過這個帳號看起來很像Pancake的流動性挖礦合約
-交易紀錄我還沒看明白
-不過從12/23號撈出來的4418筆紀錄裡面
-他只有跟三個合約互動
+有網友指出<br/>
+他發現有一帳號一直在拋售<br/>
+每天十萬FBX<br/>
+截圖顯示的帳號的BSC SCAN在此 [0x9f07679ea7011da476ed03968558742e518bca38](https://bscscan.com/address/0x9f07679ea7011da476ed03968558742e518bca38)<br/>
+不過這個帳號看起來很像Pancake的流動性挖礦合約<br/>
+交易紀錄我還沒看明白<br/>
+不過從12/23號撈出來的4418筆紀錄裡面<br/>
+他只有跟三個合約互動<br/>
 | Address| TokenTracker| Interaction Count|
 | ------------- |:-------------:| -----:|
 |[0xfd57ac98aa8e445c99bc2c41b23997573fadf795](https://bscscan.com/address/0xfd57ac98aa8e445c99bc2c41b23997573fadf795)|ForthBox Coin (FBX)|2204|
