@@ -97,3 +97,19 @@ Maturity - 14% / Community - 83% / Contract - 98%
 12/25的走勢來看
 並沒有發生回購
 ![ad](https://user-images.githubusercontent.com/22489112/147380351-b510a1f7-fd8d-4d3c-84cd-5ff371908726.PNG)
+
+## 持續拋賣
+![ae](https://user-images.githubusercontent.com/22489112/147380712-11d5606b-e3de-4ad5-814d-47ea979bf9b6.PNG)
+有網友指出
+他發現有一帳號一直在拋售
+每天十萬FBX
+截圖顯示的帳號的BSC SCAN在此 [0x9f07679ea7011da476ed03968558742e518bca38](https://bscscan.com/address/0x9f07679ea7011da476ed03968558742e518bca38)
+不過這個帳號看起來很像Pancake的流動性挖礦合約
+交易紀錄我還沒看明白
+不過從12/23號撈出來的4418筆紀錄裡面
+他只有跟三個合約互動
+| Address| TokenTracker| Interaction Count|
+| ------------- |:-------------:| -----:|
+|[0xfd57ac98aa8e445c99bc2c41b23997573fadf795](https://bscscan.com/address/0xfd57ac98aa8e445c99bc2c41b23997573fadf795)|ForthBox Coin (FBX)|2204|
+|[0x9f07679ea7011da476ed03968558742e518bca38](https://bscscan.com/address/0x9f07679ea7011da476ed03968558742e518bca38)|Pancake LPs (Cake-LP)|10|
+|[0x55d398326f99059ff775485246999027b3197955](https://bscscan.com/address/0x55d398326f99059ff775485246999027b3197955)|Binance-Peg BSC-USD (BSC-USD)|2204|
