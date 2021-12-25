@@ -2,6 +2,7 @@
 
 [上新FORTHBOX 游戏聚合孵化器 领取猿神 NFT by xtt](https://www.youtube.com/watch?v=vRpWysmQ-fM) <br/>
 [元宇宙猿神教學 by Roy](https://www.youtube.com/watch?v=du59UNAQGl8)<br/>
+[Is the FORTHBOX Coin a scam? Checking FBX Token for Fraud](https://www.youtube.com/watch?v=vqnDZSBDoTY)<br/>
 
 
 ## 文章
