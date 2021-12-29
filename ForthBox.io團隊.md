@@ -42,4 +42,12 @@ CEO of Zelwin.com - Marketplace of Goods<br/>
 Entrepreneur. Mentor. Speaker. Advisor.     <br/>
 
 ## 合作夥伴
-![aa](https://user-images.githubusercontent.com/22489112/147375294-ab4d1a4d-63a7-43b7-a82c-100de2d95ae5.PNG)
+![aa](https://user-images.githubusercontent.com/22489112/147375294-ab4d1a4d-63a7-43b7-a82c-100de2d95ae5.PNG)<br/>
+
+## AMA
+該團隊第一次AMA是跟BSC News<br/>
+現場的AMA很沒有意義，因為是用文字，基本上就是官宣買廣告<br/>
+最後回答的幾個問題也無關痛癢<br/>
+但是事後項目方把所有網友問的問題都回答了<br/>
+可以參考[這篇](https://medium.com/@forthboxofficial/forthbox-ama-ask-me-anything-58a7bf88b1bd)<br/>
+
