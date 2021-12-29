@@ -9,6 +9,6 @@ Game under study:
 
 [Crypto Opinion](https://www.youtube.com/channel/UCht9naNuqlszO88xl6rkx1A/videos)
 | Name          | Token         | Score| Note  |
-| ------------- |:-------------:| :-----:| :-----|
+| ------------- |:-------------:| :-----| :-----|
 | Webfour.io    | WEBFOUR      | F     |       |
 | Scar Token    | SCAR         |   F-    |
