@@ -5,9 +5,12 @@
    也有網友說gitbook有出來<br/>
    但我還沒有看到任何報告或數據<br/>
 
-另外有熱心網友提供這個網站 [Certik Audit](https://www.certik.com/projects/forthbox)<br/>
+另外有熱心網友提供這個網站 [Certik Audit: FBX](https://www.certik.com/projects/forthbox)<br/>
 ![u](https://user-images.githubusercontent.com/22489112/145181401-c304762b-1662-423c-a84a-4823bbdafab9.PNG)<br/>
 看起來還在過程中<br/>
+
+[Certik Audit: Forthbridge](https://www.certik.com/projects/forthbridge)<br/>
+看起來12/23已經審計完了，但是到現在還沒公佈<br/>
 
   有一個電報群叫做[牛仔資本](https://t.me/CowboyCapital)<br/>
   ![牛仔資本](https://user-images.githubusercontent.com/22489112/145173357-6351cf4e-8384-4518-a2d6-b534cac895d2.PNG)<br/>
