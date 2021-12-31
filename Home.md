@@ -11,4 +11,5 @@ Game under study:
 | Name          | Token         | Score| Note  |
 | ------------- |:-------------:| :-----| :-----|
 | Webfour.io    | WEBFOUR      | F     |       |
-| Scar Token    | SCAR         |   F-    |
+| Scar Token    | SCAR         |   F-    |  |
+| MULTIVERSE    | MVS          | F | |
