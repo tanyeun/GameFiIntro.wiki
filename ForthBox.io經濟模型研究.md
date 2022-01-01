@@ -9,8 +9,14 @@
 ![u](https://user-images.githubusercontent.com/22489112/145181401-c304762b-1662-423c-a84a-4823bbdafab9.PNG)<br/>
 看起來還在過程中<br/>
 
+1/1/2022更新，審計報告出來了<br/>
+![af](https://user-images.githubusercontent.com/22489112/147844112-e638a899-27df-4d36-af9b-52e5656b9cac.PNG)<br/>
+
 [Certik Audit: Forthbridge](https://www.certik.com/projects/forthbridge)<br/>
 看起來12/23已經審計完了，但是到現在還沒公佈<br/>
+
+1/1/2022更新，審計報告出來了<br/>
+![ag](https://user-images.githubusercontent.com/22489112/147844114-f64c87d0-b475-46f9-ae84-c926f7cf0cee.PNG) <br/>
 
   有一個電報群叫做[牛仔資本](https://t.me/CowboyCapital)<br/>
   ![牛仔資本](https://user-images.githubusercontent.com/22489112/145173357-6351cf4e-8384-4518-a2d6-b534cac895d2.PNG)<br/>
