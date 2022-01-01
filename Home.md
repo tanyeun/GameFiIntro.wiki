@@ -13,3 +13,4 @@ Game under study:
 | Webfour.io    | WEBFOUR      | F     |       |
 | Scar Token    | SCAR         |   F-    |  |
 | MULTIVERSE    | MVS          | F | |
+| Voxies        | VOXEL        | A | |
